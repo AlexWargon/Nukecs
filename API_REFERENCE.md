@@ -1117,7 +1117,7 @@ ensure that pool slot exists. Use `Res<T>` for resource state. Aspects implement
 update a cached per-type aspect for that entity. Do not retain its mutable
 reference across another aspect access or share it across parallel work.
 
-Rendering samples and scene setup are in [Demos/README.md](https://github.com/AlexWargon/Nukecs/blob/f08a7b5afe9ae574b42fdaab56819fd7838d8b33/Demos/README.md).
+Rendering samples and scene setup are in [Demos/README.md](https://github.com/AlexWargon/Nukecs/blob/29140b7a6c88ed1f63030334679b32dfb0159b27/Demos/README.md).
 
 ## World Serialization
 
